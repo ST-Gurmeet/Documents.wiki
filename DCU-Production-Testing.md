@@ -10,7 +10,7 @@ In order to test SOM DUT, we require a golden unit of CPU, and SOM DUT is insert
 Need to explore the test points on the SOM Board, for all the hardware level testing.
 SOM will also go through functional testing, to test out all the peripherals driven through SOM
 
-## Testing the following peripherals listed below:
+### Testing the following peripherals listed below:
 1. Memories: eMMC, DDR4 RAm, QSPI NOR Flash.
 1. IIC
 1. PMIC
