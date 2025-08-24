@@ -27,4 +27,3 @@ SOM will also go through functional testing, to test out all the peripherals dri
 1. RTC
 1. USB
 
-
